@@ -1,0 +1,19 @@
+{
+    "workbench.colorTheme": "Andromeda Night Italic",
+    "editor.linkedEditing": true,
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.exe": "default"
+    },
+    "files.autoSave": "afterDelay",
+    "python.defaultInterpreterPath": "C:\\Python314\\python.exe",
+    "terminal.integrated.allowedLinkSchemes": [
+        "file",
+        "http",
+        "https",
+        "mailto",
+        "vscode",
+        "vscode-insiders",
+        "ms-settings"
+    ]
+}
